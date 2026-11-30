@@ -1,6 +1,5 @@
 ---
 tags:
   - gameart
-  - wip
 icon: 🎨
 ---

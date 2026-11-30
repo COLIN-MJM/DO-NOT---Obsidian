@@ -1,6 +1,5 @@
 ---
 tags:
   - programmation
-  - wip
 icon: 💻
 ---
