@@ -1,6 +1,6 @@
 ---
 tags:
-  - lexique
+  - old
 icon: 💭
 ---
 Le terme [[Vide]] fait référence à l'espace séparant les différents [[Corps]] d'un [[Système]].

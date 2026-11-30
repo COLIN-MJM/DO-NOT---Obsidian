@@ -1,7 +1,0 @@
----
-tags:
-  - gestiondeprojet
-  - wip
-icon: 🗓️
----
-

@@ -1,5 +1,5 @@
 ---
 icon: 💭
 tags:
-  - lexique
+  - old
 ---

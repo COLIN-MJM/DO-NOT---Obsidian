@@ -1,7 +1,7 @@
 ---
 icon: 💭
 tags:
-  - lexique
+  - old
 ---
 
 Un [[Corps]] est un élément du système physiqué, caractérisé par sa capacité à effectuer des collisions ainsi que par la possibilité pour le [[Joueur - 3Cs]] de se poser à sa surface.
