@@ -30,13 +30,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pages_V2/Game Design/Lexique/1_Idle.md",
+                "file": "Pages_V2/Game Design/Lexique/1_Idle_FreeFall.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "1_Idle"
+              "title": "1_Idle_FreeFall"
             }
           }
         ],
@@ -213,10 +213,10 @@
   },
   "active": "59c83a3c3c0d744a",
   "lastOpenFiles": [
-    "Pasted image 20261201161801.png",
-    "Pages_V2/Game Design/Lexique/3_Divekick.md",
     "Pages_V2/Game Design/Lexique/2_Uppercut.md",
-    "Pages_V2/Game Design/Lexique/1_Idle.md",
+    "Pages_V2/Game Design/Lexique/1_Idle_FreeFall.md",
+    "Pages_V2/Game Design/Lexique/3_Divekick.md",
+    "Pasted image 20261201161801.png",
     "Divekick.md",
     "Pages_V2/Recherches/Références.md",
     "Pages_V2/Game Design/Game Design.md",
@@ -250,7 +250,6 @@
     "Autres choses/Images/Pasted image 20261030144230.png",
     "Autres choses/Images/Pasted image 20261030144155.png",
     "Autres choses/Images/Pasted image 20261030144058.png",
-    "Autres choses/Images/Pasted image 20261030144226.png",
     "Autres choses/Images",
     "BartNotes/CAMERA - V1.md",
     "BartNotes/Variation pour le prototype sphérique.md",
