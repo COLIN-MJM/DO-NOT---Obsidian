@@ -30,13 +30,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pages_V2/Game Design/Lexique/2_Uppercut.md",
+                "file": "Pages_V2/Game Design/Lexique/0_Definition_Attaque.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2_Uppercut"
+              "title": "0_Definition_Attaque"
             }
           }
         ],
@@ -213,8 +213,8 @@
   },
   "active": "7b29141f1b6ea761",
   "lastOpenFiles": [
-    "Pages_V2/Game Design/Lexique/0_Definition_Attaque.md",
     "Pages_V2/Game Design/Lexique/2_Uppercut.md",
+    "Pages_V2/Game Design/Lexique/0_Definition_Attaque.md",
     "Pages_V2/Game Design/Lexique/1_Idle_FreeFall.md",
     "Accueil - Donut_Reboot.md",
     "Pages_V2/Game Design/Lexique/3_Divekick.md",
