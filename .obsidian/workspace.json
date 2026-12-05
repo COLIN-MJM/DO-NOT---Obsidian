@@ -25,18 +25,18 @@
             }
           },
           {
-            "id": "7b29141f1b6ea761",
+            "id": "46e5930ecb54a553",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pages_V2/Game Design/Lexique/0_Definition_Attaque.md",
+                "file": "Pages_V2/Direction Artistique/Direction Artistique.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "0_Definition_Attaque"
+              "title": "Direction Artistique"
             }
           }
         ],
@@ -211,14 +211,21 @@
       "task-center:Open Task Center": false
     }
   },
-  "active": "7b29141f1b6ea761",
+  "active": "46e5930ecb54a553",
   "lastOpenFiles": [
-    "Pages_V2/Game Design/Lexique/2_Uppercut.md",
-    "Pages_V2/Game Design/Lexique/0_Definition_Attaque.md",
-    "Pages_V2/Game Design/Lexique/1_Idle_FreeFall.md",
+    "Pages_V2/Direction Artistique/Rubriques/Pipeline Technique.md",
+    "Pages_V2/Direction Artistique/Rubriques/Environnement.md",
+    "Pages_V2/Direction Artistique/Rubriques",
+    "Pages_V2/Direction Artistique/Direction Artistique.md",
+    "Pages_V2/Direction Artistique/Rubriques/Esthétique et style graphique.md",
+    "Pages_V2/Direction Artistique/Rubriques/Lumières et couleurs.md",
     "Accueil - Donut_Reboot.md",
+    "Pages_V2/Direction Artistique/Rubriques/Personnages.md",
+    "Pages_V2/Game Design/Lexique/0_Definition_Attaque.md",
+    "Pages_V2/Game Design/Lexique/2_Uppercut.md",
+    "Pages_V2/Game Design/Lexique/1_Idle_FreeFall.md",
     "Pages_V2/Game Design/Lexique/3_Divekick.md",
-    "Pasted image 20261201161801.png",
+    "Autres choses/Images/Pasted image 20261201161801.png",
     "Divekick.md",
     "Pages_V2/Recherches/Références.md",
     "Pages_V2/Game Design/Game Design.md",
@@ -250,14 +257,6 @@
     "Autres choses/Images/Pasted image 20261030145246.png",
     "Autres choses/Images/Pasted image 20261030144230.png",
     "Autres choses/Images/Pasted image 20261030144155.png",
-    "Autres choses/Images/Pasted image 20261030144058.png",
-    "Autres choses/Images",
-    "BartNotes/CAMERA - V1.md",
-    "BartNotes/Variation pour le prototype sphérique.md",
-    "Ambre/Idées et recherches.md",
-    "Pages_V2/Prototypes/Prototype v2.md",
-    "Pages_V2/Game Design/Lexique/Vide.md",
-    "Pages_V2/Game Design/Lexique/Système.md",
-    "Pages_V2/Game Design/Lexique/Corps/Corps - Récepteurs.md"
+    "Autres choses/Images/Pasted image 20261030144058.png"
   ]
 }
