@@ -6,6 +6,8 @@ banner: "radial-gradient(circle at 2% 79%, #5d0788 0%, #290b79 100%)"
 ---
 [[Références]] 
 
+<span style="font-weight:bold">NOTE POUR SOIS MEME (Bart) =</span> Designer la <span style="color:#1c7ed6">walkinSpeed</span> pour qu'au début elle garde la vitesse latérale au moment de la collision avec le sol MAIS qu'elle lerp rapidement vers une <span style="color:#1c7ed6">maxWalkingSpeed</span>. Les joueurs pourront donc aller plus vite que la maxWalkingSpeed pendant un instant puis serait ramené à la <span style="color:#1c7ed6">maxWalkingSpeed</span> ce qui devrait donner un effet plus smooth lorsqu'on atterrit.
+
 **Description Idle :** L'idle est l'état que l'avatar adopte lorsqu'il n'est pas dans une state d'action tel que : "Uppercut", "Divekick"...
 
 * **<span style="color:#e0313a; text-decoration:underline">Idle</span>** : L'avatar peut se déplacer vers la gauche et la droite à une vitesse fixe <span style="color:#1c7ed6">walkingSpeed</span> à la réponse de l'input de mouvement. Sans input, l'avatar s'arrête instantanément. Le mouvement n'est pas influencé par la moindre inertie.
