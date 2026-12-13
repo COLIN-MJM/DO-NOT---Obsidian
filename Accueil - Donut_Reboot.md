@@ -6,7 +6,7 @@ tags:
 ---
 ## Pitch (Toy)
 ---
--
+
 
 ## Approche actuelle
 ___
