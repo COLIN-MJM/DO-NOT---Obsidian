@@ -12,15 +12,17 @@ Description : <span style="color:#f76707">Le Slide</span> est une attaque de l'a
 
 **Anticipation :** 5 frames ;
 	Cancel : 
-		avec une attaque, envois vers la state [[2_Uppercut]] ; *(à terme je pense avoir un uppercut différent, qui envois plus haut spécifiquement si c'est cancel pendant l'anticipation ptet ?)*
-		avec la collision d'un mur ou le joueur atteint le 0 de vitesse -> Active la phase de Relâchement. *(peut être rajouter un Wallbonk plus tard ?)*
+		- avec une attaque, envois vers la state [[2_Uppercut]] ; *(à terme je pense avoir un uppercut différent, qui envois plus haut spécifiquement si c'est cancel pendant l'anticipation ptet ?)*
+		- le joueur atteint le 0 de vitesse -> Active la phase de Relâchement. 
+		- Collision avec un mur -> [[4.1_SlideWallBonk]]
 	Description :
 		Le vecteur du joueur au moment de la collision est convertie en vecteur en avant. 
 		-<span style="color:#2f9e44">C'est dès l'anticipation que la hitbox change de taille. Cette même hitbox revient à sa taille d'origine dès que l'avatar n'est plus en slide.</span>
 **Exécution :** PAS LIMITÉE PAR LE NOMBRE DE FRAMES ;
 	Cancel :
-		avec une attaque, envois vers la state [[2_Uppercut]] ;
-		avec la collision d'un mur ou le joueur atteint le 0 de vitesse -> Active la phase de Relâchement. *(peut être rajouter un Wallbonk plus tard ?)*
+		- avec une attaque, envois vers la state [[2_Uppercut]] ;
+		- le joueur atteint le 0 de vitesse -> Active la phase de Relâchement. 
+		- Collision avec un mur -> [[4.1_SlideWallBonk]]
 	Description :
 		La vitesse est conservé jusqu'à <span style="color:#1c7ed6">frameT</span> définit dans l'inspecteur à partir de laquelle je décide d'une valeur me permettant de diviser la vitesse actuellement à chaque frame. Je peux décider d'une frame à laquelle rajouter une nouvelle <span style="color:#1c7ed6">frameT</span> qui me permettraient de, par exemple, mettre une division encore plus violente pour la suite etc 
 		*(Plus tard, il faudra probablement coder un calcul plus élégant mais ça devrait quand même faire le café comme ça)*
@@ -30,4 +32,4 @@ Description : <span style="color:#f76707">Le Slide</span> est une attaque de l'a
 		avec une attaque, envois vers la state [[2_Uppercut]] ;
 		CAS SPECIAL -> Utiliser l'input de mouvement pendant cette phase -> Cancel la phase de rêlachement (animation etc) et transitionne directement dans [[1_Idle_FreeFall]] ce qui permettrait au joueur de se déplacer directement (sans avoir à attendre à 0 de vitesse pendant 3 frames)
 	Description :
-		Animation de transition vers l'Idle, se déclanche lorsque le joueur 
+		Animation de transition vers l'Idle.
