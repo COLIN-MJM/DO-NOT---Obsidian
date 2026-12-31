@@ -10,7 +10,7 @@ Description : <span style="color:#f76707">Le Wallkick</span> se produit lorsque 
 
 **Anticipation :** 3 frame ;
 	Cancel : 
-		<span style="color:#f76707">Groundpound</span>.
+		[[6_GroundPound et LandedGroundPound]].
 	Description : 
 		Aucun mouvement, le joueur est figé pendant ces 3 frames.
 **Exécution :** 15 frames ;

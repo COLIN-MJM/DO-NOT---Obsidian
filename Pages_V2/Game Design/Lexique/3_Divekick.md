@@ -10,15 +10,15 @@ tags:
 
 **Anticipation :** 5 frames ;
 	Cancel : 
-		avec une attaque, envois vers la state [[Groundpound]] ;
-		avec la collision d'un mur, envois vers la state [[Wallkick]] ;
+		avec une attaque, envois vers la state [[6_GroundPound et LandedGroundPound]] ;
+		avec la collision d'un mur, envois vers la state [[5_Wallkick]] ;
 		avec la collision d'un sol, envois vers la state [[4_Slide]].
 	Description :
 		Pendant l'anticipation, le Momentum latéral et vertical est momentanément arrêté et seulement le Momentum latéral est gardé en mémoire (<span style="color:#1c7ed6">savedLateralSpeed</span>). Un très léger déplacement vers le haut se produit (comme une sorte de rebond avant l'exécution).
 **Exécution :** 10 frames ;
 	Cancel :
-		avec une attaque, envois vers la state [[Groundpound]] ;
-		avec la collision d'un mur, envois vers la state [[Wallkick]] ;
+		avec une attaque, envois vers la state [[6_GroundPound et LandedGroundPound]] ;
+		avec la collision d'un mur, envois vers la state [[5_Wallkick]] ;
 		avec la collision d'un sol, envois vers la state [[4_Slide]].
 	Description :
 		Au start de l'exécution, l'avatar est brusquement propulsé vers le bas + <span style="color:#1c7ed6">savedLateralSpeed</span>. **Important** : Si le <span style="color:#1c7ed6">savedLateralSpeed</span> est plus bas que <span style="color:#1c7ed6">minimumLateralSpeed</span>, <span style="color:#1c7ed6">minimumLateralSpeed</span> est appliqué à la place. Si le joueur provoque un Divekick dans le sens opposé au <span style="color:#1c7ed6">savedLateralSpeed</span>, elle n'est pas prise en compte et <span style="color:#1c7ed6">minimumLateralSpeed</span> est appliqué à la place.
@@ -26,8 +26,8 @@ tags:
 		
 **Relâchement :** 3 frames.
 	Cancel :
-		avec une attaque, envois vers la state [[Groundpound]] ;
-		avec la collision d'un mur, envois vers la state [[Wallkick]] ;
+		avec une attaque, envois vers la state [[6_GroundPound et LandedGroundPound]] ;
+		avec la collision d'un mur, envois vers la state [[5_Wallkick]] ;
 		avec la collision d'un sol, envois vers la state [[4_Slide]].
 	Description :
 		Animation de transition vers le FreeFall;
